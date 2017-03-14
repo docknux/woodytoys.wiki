@@ -25,3 +25,12 @@ Si on a pu se connecter aux différents sites en utilisant l'URL plutôt que l'a
 
 ### Resolver DNS
 Se connecter sur la machine de test interne. Vérifier que le DNS utilisé est bien celui de Woodytoys. Vérifier à l'aide de `dig`, par exemple, si l'on parvient bien à résoudre une url en utilisant notre résolver.
+
+# Ports utilisés pour les différents services
+- Web static : 3000
+- Web ERP : 3001
+- Web B2B : 3002
+- DB : ??
+- NS : 53
+
+Docker Swarm redirige automatiquement les requêtes vers le bon conteneur. L'adresse ip de n'importe quel permet d'accéder à n'importe quel service; Utiliser par exemple : 151.80.119.135.
