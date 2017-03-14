@@ -6,19 +6,19 @@ Les services se (re)lancent automatiquement. Si il est nécéssaire d'arrêter u
 Afin de vérifier que les services fonctionnent bien comme prévu, voici une procédure par service.
 
 ## Sécurité
-Vérifier que seuls les ports utilisés (spécifiés dans le Trello) sont ouverts. Utiliser par exemple `nmap` depuis une machine extérieure ou `netstat` depuis le vps. Recommencer sur tous les VPS.
+Vérifier que seuls les ports utilisés sont ouverts. Utiliser par exemple `nmap` depuis une machine extérieure ou `netstat` depuis le vps. Recommencer sur tous les VPS.
 
 Essayer de se connecter par ssh via mot de passe. Constater que cela ne fonctionne pas.
 
 ## Services
 ### Site web publique
-Se connecter au site web publique; soit par l'URL soit par l'adresse IP:PORT directement tel que spécifié dans le Trello.
+Se connecter au site web publique; soit par l'URL soit par l'adresse IP:PORT directement.
 
 ### Site web interne
-Tenter de se connecter au site web publique depuis l'extérieur du réseau, constater que ça ne fonctionne pas; soit par l'URL soit par l'adresse IP:PORT directement tel que spécifié dans le Trello. Réessayer depuis la machine de test interne; d'où ça doit être possible.
+Tenter de se connecter au site web publique depuis l'extérieur du réseau, constater que ça ne fonctionne pas; soit par l'URL soit par l'adresse IP:PORT directement. Réessayer depuis la machine de test interne; d'où ça doit être possible.
 
 ### Site web B2B
-Se connecter au site web B2B; soit par l'URL soit par l'adresse IP:PORT directement tel que spécifié dans le Trello. Effectuer une simple requête afin de tester également la base de données.
+Se connecter au site web B2B; soit par l'URL soit par l'adresse IP:PORT directement. Effectuer une simple requête afin de tester également la base de données.
 
 ### Name Server
 Si on a pu se connecter aux différents sites en utilisant l'URL plutôt que l'addresse IP:PORT, c'est que le Name Server fonctionne.
