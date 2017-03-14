@@ -34,3 +34,12 @@ Se connecter sur la machine de test interne. Vérifier que le DNS utilisé est b
 - NS : 53
 
 Docker Swarm redirige automatiquement les requêtes vers le bon conteneur. L'adresse ip de n'importe quel permet d'accéder à n'importe quel service; Utiliser par exemple : 151.80.119.135.
+
+Les ports suivants doivent être ouverts pour que docker Swarm fonctionne.
+- Pour le Swarm
+    - 2377 TCP
+    - 7946 TCP/UDP
+    - 4789 UDP
+- Pour le routing mesh (redirections de n’importe quel node vers le bon node)
+    - 7946 TCP/UDP
+    - 4789 UDP
