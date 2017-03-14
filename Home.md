@@ -1,0 +1,27 @@
+# Procédure de validation
+Sur le manager node, la commande `docker service ls` permet de voir le statut des différents services.
+
+Les services se (re)lancent automatiquement. Si il est nécéssaire d'arrêter un service, il faut exécuter la commande `docker service update --replicas 0 <service name>`. Pour le relancer, mettre `--replicas` à 1 (ou plus, en fonction du service.)
+
+Afin de vérifier que les services fonctionnent bien comme prévu, voici une procédure par service.
+
+## Sécurité
+Vérifier que seuls les ports utilisés (spécifiés dans le Trello) sont ouverts. Utiliser par exemple `nmap` depuis une machine extérieure ou `netstat` depuis le vps. Recommencer sur tous les VPS.
+
+Essayer de se connecter par ssh via mot de passe. Constater que cela ne fonctionne pas.
+
+## Services
+### Site web publique
+Se connecter au site web publique; soit par l'URL soit par l'adresse IP:PORT directement tel que spécifié dans le Trello.
+
+### Site web interne
+Tenter de se connecter au site web publique depuis l'extérieur du réseau, constater que ça ne fonctionne pas; soit par l'URL soit par l'adresse IP:PORT directement tel que spécifié dans le Trello. Réessayer depuis la machine de test interne; d'où ça doit être possible.
+
+### Site web B2B
+Se connecter au site web B2B; soit par l'URL soit par l'adresse IP:PORT directement tel que spécifié dans le Trello. Effectuer une simple requête afin de tester également la base de données.
+
+### Name Server
+Si on a pu se connecter aux différents sites en utilisant l'URL plutôt que l'addresse IP:PORT, c'est que le Name Server fonctionne.
+
+### Resolver DNS
+Se connecter sur la machine de test interne. Vérifier que le DNS utilisé est bien celui de Woodytoys. Vérifier à l'aide de `dig`, par exemple, si l'on parvient bien à résoudre une url en utilisant notre résolver.
