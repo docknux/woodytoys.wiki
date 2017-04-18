@@ -22,21 +22,15 @@ Utiliser la commande `./setup.sh email list`
 
 ## Ajout d'un alias
 
-Il suffit d'éditer le fichier `config/postfix-virtual.cf`, en ajoutant une ligne de ce type :
-
-    # Alias to existing account
-    alias1@domain.tld user1@domain.tld
-
-    # Forward to external email address
-    alias2@domain.tld external@gmail.com
+Utiliser la commande `./setup.sh alias add <email> <recipient>`
 
 ## Suppression d'un alias
 
-Il suffit d'éditer le fichier `config/postfix-virtual.cf` et de supprimer la ligne correspondante.
+Utiliser la commande `./setup.sh alias del <email> <recipient>`
 
 ## Affichage de la liste des alias
 
-Toute la liste des alias se trouvent dans le fichier `config/postfix-virtual.cf`.
+Utiliser la commande `./setup.sh alias list`
 
 # Debugging
 
