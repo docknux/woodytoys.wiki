@@ -28,7 +28,7 @@ Dans `/var/mail/${domain}/${username}`.
 Login = adresse e-mail complète.
 
     # imap
-    username:           <user1@domain.tld>
+    username:           <user1@wt6.ephec-ti.be>
     password:           <mypassword>
     server:             <mail.wt6.ephec-ti.be>
     imap port:          143
@@ -36,7 +36,6 @@ Login = adresse e-mail complète.
 
     # smtp
     smtp port:          25
-    username:           <user1@domain.tld>
+    username:           <user1@wt6.ephec-ti.be>
     password:           <mypassword>
-
 
