@@ -1,12 +1,10 @@
 # Procédure de validation
-Sur le manager node, la commande `docker service ls` permet de voir le statut des différents services.
-
-Les services se (re)lancent automatiquement. Si il est nécéssaire d'arrêter un service, il faut exécuter la commande `docker service update --replicas 0 <service name>`. Pour le relancer, mettre `--replicas` à 1 (ou plus, en fonction du service.)
+Afin de voir quels conteneurs fonctionnent actuellement, utiliser la commande `docker ps`.
 
 Afin de vérifier que les services fonctionnent bien comme prévu, voici une procédure par service.
 
 ## Sécurité
-Vérifier que seuls les ports utilisés sont ouverts. Utiliser par exemple `nmap` depuis une machine extérieure ou `netstat` depuis le vps. Recommencer sur tous les VPS.
+Vérifier que seuls les ports utilisés sont ouverts. Utiliser par exemple `nmap` depuis une machine extérieure ou `netstat` depuis le vps. Recommencer sur tous les VPS. (Une liste des ports utilisés se trouve en bas de cette page.
 
 Essayer de se connecter par ssh via mot de passe. Constater que cela ne fonctionne pas.
 
