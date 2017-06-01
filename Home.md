@@ -25,9 +25,9 @@ Pour interdire l'accès à certains sites web, modifier le fichier (ce sont des 
 Même chose que pour le `www`. Vérifier que `b2b.wt6.ephec-ti.be` fonctionne bien (et est HTTPS).
 
 ### Name Server
-Tester depuis l'extérieur avec `dig` si la résolution des différents services fonctionne. Voir le [fichier de configuration de bind](woodytoys/bind/configFiles/extern-dns-soa/var/db.wt6.ephec-ti.be) pour la correspondance nom de domaine <> IP.
+Tester depuis l'extérieur avec `dig` si la résolution des différents services fonctionne. Voir le [fichier de configuration de bind](woodytoys/bind/configFiles/extern-dns-soa/var/db.wt6.ephec-ti.be) pour la correspondance nom de domaine --> IP.
 
-Tester depuis une machine dans le LAN si il est possible de résoudre les adresses internes au LAN. Voir [fichier de configuration de bind](woodytoys/bind/configFiles/local-dns-soa/var/db.wt6.ephec-ti.be) pour la correspondance nom de domain <> IP.
+Tester depuis une machine dans le LAN si il est possible de résoudre les adresses internes au LAN. Voir le [fichier de configuration de bind](woodytoys/bind/configFiles/local-dns-soa/var/db.wt6.ephec-ti.be) pour la correspondance nom de domain --> IP.
 
 Tester depuis une machine dans le LAN si il est bien impossible de résoudre une adresse externe.
 
