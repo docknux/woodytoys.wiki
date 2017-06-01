@@ -36,6 +36,11 @@ Tester depuis une machine dans le LAN et connectée à Squid si il est bien poss
 ### Resolver DNS
 Se connecter sur la machine de test interne. Vérifier que le DNS utilisé est bien celui de Woodytoys. Vérifier à l'aide de `dig`, par exemple, si l'on parvient bien à résoudre une url en utilisant notre résolver.
 
+### Mail
+Envoyer un mail depuis l'extérieur vers une adresse e-mail interne (par exemple : admin-1@mail.wt6.ephec-ti.be).
+
+Se connecter à ce compte; vérifier que le mail a bien été reçu et y répondre.
+
 # Ports utilisés pour les différents services
 - Web : 80 et 443 (ssl)
 - NS : 53
