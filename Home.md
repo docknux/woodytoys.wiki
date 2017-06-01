@@ -10,31 +10,36 @@ Essayer de se connecter par ssh via mot de passe. Constater que cela ne fonction
 
 ## Services
 ### Site web publique
-Se connecter au site web publique; soit par l'URL soit par l'adresse IP:PORT directement.
+Se connecter au site web publique `www.wt6.ephec-ti.be`. Vérifier que `wt6.ephec-ti.be` redirige bien vers `www`. Vérifier que `http://www.wt6.ephec-ti.be` est bien redirigé vers du https.
 
 ### Site web interne
-Tenter de se connecter au site web publique depuis l'extérieur du réseau, constater que ça ne fonctionne pas; soit par l'URL soit par l'adresse IP:PORT directement. Réessayer depuis la machine de test interne; d'où ça doit être possible.
+Tenter de se connecter au site web publique depuis l'extérieur du réseau, constater que ça ne fonctionne pas; soit par l'URL soit par l'adresse IP:PORT directement.
+
+Pour créer des utilisateurs, utiliser la commande `docker exec -it squid /bin/sh -c "htpasswd -b /etc/squid3/users <user> <password>"` sur l'hôte docker.
+
+Depuis une machine connectée au LAN, configurer l'OS ou le navigateur pour utiliser le proxy HTTP `squid.wt6.ephec-ti.be` avec un nom d'utilisateur et un mot de passe valide.
+
+Pour interdire l'accès à certains sites web, modifier le fichier (ce sont des regex) `woodytoys/squid/configFiles/denydomain` et relancer le conteneur Squid.
 
 ### Site web B2B
-Se connecter au site web B2B; soit par l'URL soit par l'adresse IP:PORT directement. Effectuer une simple requête afin de tester également la base de données.
+Même chose que pour le `www`. Vérifier que `b2b.wt6.ephec-ti.be` fonctionne bien (et est HTTPS).
 
 ### Name Server
-Si on a pu se connecter aux différents sites en utilisant l'URL plutôt que l'addresse IP:PORT, c'est que le Name Server fonctionne.
+Tester depuis l'extérieur avec `dig` si la résolution des différents services fonctionne. Voir `woodytoys/bind/configFiles/extern-dns-soa/var/db.wt6.ephec-ti.be` pour la correspondance nom de domaine <> IP.
+
+Tester depuis une machine dans le LAN si il est possible de résoudre les adresses internes au LAN. Voir `woodytoys/bind/configFiles/local-dns-soa/var/db.wt6.ephec-ti.be` pour la correspondance nom de domain <> IP.
+
+Tester depuis une machine dans le LAN si il est bien impossible de résoudre une adresse externe.
+
+Tester depuis une machine dans le LAN et connectée à Squid si il est bien possible de se connecter à des sites externes.
 
 ### Resolver DNS
 Se connecter sur la machine de test interne. Vérifier que le DNS utilisé est bien celui de Woodytoys. Vérifier à l'aide de `dig`, par exemple, si l'on parvient bien à résoudre une url en utilisant notre résolver.
 
 # Ports utilisés pour les différents services
-- Reverse-proxy : 80
+- Web : 80 et 443 (ssl)
 - NS : 53
-
-Docker Swarm redirige automatiquement les requêtes vers le bon conteneur. L'adresse ip de n'importe quel permet d'accéder à n'importe quel service; Utiliser par exemple : 151.80.119.135.
-
-Les ports suivants doivent être ouverts pour que docker Swarm fonctionne.
-- Pour le Swarm
-    - 2377 TCP
-    - 7946 TCP/UDP
-    - 4789 UDP
-- Pour le routing mesh (redirections de n’importe quel node vers le bon node)
-    - 7946 TCP/UDP
-    - 4789 UDP
+- SIP : 5060
+- Mail : 993 (imap+tls), 25 (smtp), 587 (smtp+tls)
+- Tunnel ssh (vers Admin-1) : 4022
+- SSH (host) : 22
