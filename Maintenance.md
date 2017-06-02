@@ -44,7 +44,7 @@ Depuis l'hôte, exécuter le script se trouvant dans le git : `woodytoys/mail/se
 Il faut modifier le fichier `docker-compose.yml` à la racine du git. Ensuite, puller les changements dans le repertoire `/home/denis/woodytoys/` et redémarrer le conteneur voulu (voir 'Manipulations habituelles').
 
 ### Recréer l'image
-Modifier le contenu du Dockerfile selon l'envie (ou pas nécessairement, si il faut simplement mettre à jour). Pusher les changements. Aller sur Docker Hub et lancer la création des images voulues. Lancer `docker-compose restart` sur l'hôte.
+Modifier le contenu du Dockerfile selon l'envie (ou pas nécessairement, si il faut simplement mettre à jour). Pusher les changements. Aller sur Docker Hub et lancer la création des images voulues. Une fois le build de l'image complet, lancer `docker-compose pull; docker-compose restart <nom du conteneur>`.
 
 ## Structure git
 Le git se trouve à l'adresse : https://github.com/docknux/woodytoys
