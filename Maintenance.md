@@ -47,6 +47,7 @@ Il faut modifier le fichier `docker-compose.yml` à la racine du git. Ensuite, p
 Modifier le contenu du Dockerfile selon l'envie (ou pas nécessairement, si il faut simplement mettre à jour). Pusher les changements. Aller sur Docker Hub et lancer la création des images voulues. Lancer `docker-compose restart` sur l'hôte.
 
 ## Structure git
+Le git se trouve à l'adresse : https://github.com/docknux/woodytoys
 Chaque conteur a son dossier correspondant à la racine du git. Parfois, plusieurs conteneurs sont lancés à partir de la même image; dans le cas de bind, chaque conteneur a son sous dossier.
 
 Le dossier `vps-config` contient plusieurs scripts utilisés pour configurer l'hôte, les certificats ssl, etc.
