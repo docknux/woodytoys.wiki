@@ -41,6 +41,14 @@ Envoyer un mail depuis l'extérieur vers une adresse e-mail interne (par exemple
 
 Se connecter à ce compte; vérifier que le mail a bien été reçu et y répondre.
 
+### VoIP
+Se connecter sur plusieurs postes différents et faire des appels internes.
+Vérifier que : 
+- Seul la secrétaire peut joindre le directeur
+- La secrétaire, le directeur et les commerciaux sont les seuls à pouvoir effectuer des appels vers l'extérieur
+- Depuis l'extérieur, seul l'extension `contact` est disponible, et fait sonner le poste de la secrétaire
+- Lorsque l'on appelle le numéro des commerciaux, tous les postes des commerciaux sonnent en même temps
+
 # Ports utilisés pour les différents services
 - Web : 80 et 443 (ssl)
 - NS : 53
