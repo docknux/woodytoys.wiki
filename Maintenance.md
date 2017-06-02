@@ -1,11 +1,10 @@
 # Manipulation habituelles
 
-Pour voir l'état des conteneurs lancés ainsi que leur noms : `docker ps`
-Pour redémarrer un conteneur : `docker-compose restart <nom du conteneur>`
-Pour stopper ou démarrer un conteneur : `docker-compose [start,stop] <nom du conteneur>`
-Pour redémarrer tous les services : `docker-compose restart`
-
-Pour mettre à jour l'hôte (les paquets système sont mis à jour automatiquement, les autres non) : `sudo apt update && sudo apt upgrade`
+- Pour voir l'état des conteneurs lancés ainsi que leur noms : `docker ps`
+- Pour redémarrer un conteneur : `docker-compose restart <nom du conteneur>`
+- Pour stopper ou démarrer un conteneur : `docker-compose [start,stop] <nom du conteneur>`
+- Pour redémarrer tous les services : `docker-compose restart`
+- Pour mettre à jour l'hôte (les paquets système sont mis à jour automatiquement, les autres non) : `sudo apt update && sudo apt upgrade`
 
 # Mise à jour des conteneurs
 
