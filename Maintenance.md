@@ -48,6 +48,7 @@ Modifier le contenu du Dockerfile selon l'envie (ou pas nécessairement, si il f
 
 ## Structure git
 Le git se trouve à l'adresse : https://github.com/docknux/woodytoys
+
 Chaque conteur a son dossier correspondant à la racine du git. Parfois, plusieurs conteneurs sont lancés à partir de la même image; dans le cas de bind, chaque conteneur a son sous dossier.
 
 Le dossier `vps-config` contient plusieurs scripts utilisés pour configurer l'hôte, les certificats ssl, etc.
