@@ -6,6 +6,8 @@
 - Pour redémarrer tous les services : `docker-compose restart`
 - Pour mettre à jour l'hôte (les paquets système sont mis à jour automatiquement, les autres non) : `sudo apt update && sudo apt upgrade`
 
+Les logs des conteneurs sont accessible via `docker logs <nom du conteneur>`. Ils se trouvent également dans `/srv/docker/<nom du conteneur>` (ce sont des volumes docker).
+
 # Mise à jour des conteneurs
 
 ## Différents moyens de configuration par image
