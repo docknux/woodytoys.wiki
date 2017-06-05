@@ -29,6 +29,8 @@ Les logs des conteneurs sont accessible via `docker logs <nom du conteneur>`. Il
   * recréer l'image
 - desktops
   * recréer l'image
+- web
+  * recréer l'image
 
 ### Volume Docker
 Modifier les fichiers dans le dossier git voulu (voir le point 'Structure Git' plus bas). Ensuite, puller les changements dans le repertoire `/home/denis/woodytoys/` de l'hôte.
