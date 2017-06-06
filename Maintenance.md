@@ -33,7 +33,7 @@ Les logs des conteneurs sont accessible via `docker logs <nom du conteneur>`. Il
   * recréer l'image
 
 ### Volume Docker
-Modifier les fichiers dans le dossier git voulu (voir le point 'Structure Git' plus bas). Ensuite, puller les changements dans le repertoire `/home/denis/woodytoys/` de l'hôte.
+Modifier les fichiers dans le dossier git voulu (voir le point 'Structure Git' plus bas). Ensuite, puller les changements dans le repertoire git `woodytoys/` de l'hôte.
 
 Il ne reste plus qu'à redémarrer les conteneurs voulus.
 
@@ -45,7 +45,7 @@ Depuis l'hôte, exécuter la commande `docker exec -it squid /bin/sh -c "htpassw
 Depuis l'hôte, exécuter le script se trouvant dans le git : `woodytoys/mail/setup.sh`. Voir instructions à [[la page de notre wiki|Mail]].
 
 ### Variables d'environnement
-Il faut modifier le fichier `docker-compose.yml` à la racine du git. Ensuite, puller les changements dans le repertoire `/home/denis/woodytoys/` et redémarrer le conteneur voulu (voir 'Manipulations habituelles').
+Il faut modifier le fichier `docker-compose.yml` à la racine du git. Ensuite, puller les changements dans le repertoire git `woodytoys/` et redémarrer le conteneur voulu (voir 'Manipulations habituelles').
 
 ### Recréer l'image
 Modifier le contenu du Dockerfile selon l'envie (ou pas nécessairement, si il faut simplement mettre à jour). Pusher les changements. Aller sur Docker Hub et lancer la création des images voulues. Une fois le build de l'image complet, lancer `docker-compose pull; docker-compose restart <nom du conteneur>`.
@@ -55,7 +55,7 @@ Le git se trouve à l'adresse : https://github.com/docknux/woodytoys
 
 Chaque conteur a son dossier correspondant à la racine du git. Parfois, plusieurs conteneurs sont lancés à partir de la même image; dans le cas de bind, chaque conteneur a son sous dossier.
 
-Le dossier `vps-config` contient plusieurs scripts utilisés pour configurer l'hôte, les certificats ssl, etc.
+Le dossier `vps-config` contient plusieurs scripts utilisés pour configurer l'hôte, génération des certificats ssl, etc.
 
 La racine contient un `README` expliquant rapidement le but du repo et comment préparer l'hôte afin de pouvoir lancer nos services.
 
