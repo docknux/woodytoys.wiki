@@ -22,9 +22,11 @@ Les logs des conteneurs sont accessible via `docker logs <nom du conteneur>`. Il
   * recréer l'image
 - db
   * variables d'environnement (certains paramètres de la BDD)
+  * volume docker (data de la bdd)
   * recréer l'image
 - mail
   * variables d'environnement (activation/désactivation de sous services : anti-spam, anti-virus, etc.)
+  * volume docker (data des mails)
   * execution de commandes dans un conteneur déjà lancé (création de comptes, etc.)
   * recréer l'image
 - desktops
