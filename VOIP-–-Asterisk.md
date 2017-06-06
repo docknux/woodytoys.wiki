@@ -1,3 +1,14 @@
+# Plan de numérotation
+ 50 - Directeur01
+ 90 - Mailbox
+101 - Secrétaire01
+201 - Ouvrier01
+300 - Tous les comptables
+301 - Comptable01
+302 - Comptable02
+401 - Commercial01
+601 - Secretaire BuzzToys
+
 # Fonctionnement
 Nous utilisons Asterisk comme PBX pour la VOIP.
 
