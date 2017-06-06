@@ -53,6 +53,7 @@ Vérifier que :
 - Web : 80 et 443 (ssl)
 - NS : 53
 - SIP : 5060
+- RTP : 10000-12000
 - Mail : 993 (imap+tls), 25 (smtp), 587 (smtp+tls)
 - Tunnel ssh (vers Admin-1) : 4022
 - SSH (host) : 22
