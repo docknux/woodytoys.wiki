@@ -15,7 +15,9 @@ Se connecter au site web publique `www.wt6.ephec-ti.be`. Vérifier que `wt6.ephe
 ### Site web interne
 Tenter de se connecter au site web publique depuis l'extérieur du réseau, constater que ça ne fonctionne pas; soit par l'URL soit par l'adresse IP:PORT directement.
 
-Pour créer des utilisateurs, utiliser la commande `docker exec -it squid /bin/sh -c "htpasswd -b /etc/squid3/users <user> <password>"` sur l'hôte docker.
+Pour créer des utilisateurs pour le proxy HTTP, utiliser la commande `docker exec -it squid /bin/sh -c "htpasswd -b /etc/squid3/users <user> <password>"` sur l'hôte docker.
+
+Pour créer des utilisateurs sur un desktop, utiliser la commande par exemple `docker exec -it admin-1 /bin/sh -c "adduser syvido"` sur l'hôte docker.
 
 Depuis une machine connectée au LAN, configurer l'OS ou le navigateur pour utiliser le proxy HTTP `squid.wt6.ephec-ti.be` avec un nom d'utilisateur et un mot de passe valide.
 
