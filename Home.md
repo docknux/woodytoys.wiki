@@ -19,6 +19,8 @@ Pour créer des utilisateurs pour le proxy HTTP, utiliser la commande `docker ex
 
 Pour créer des utilisateurs sur un desktop, utiliser la commande par exemple `docker exec -it admin-1 /bin/sh -c "adduser syvido"` sur l'hôte docker.
 
+Pour vous connectez à une machine du LAN depuis votre ordinateur, utiliser un tunnel ssh vers le container admin-1. Par exemple : `ssh -nNT -C -L 8080:squid.wt6.ephec-ti.be:3128 -D 4080 -p 4022 syvido@wt6.ephec-ti.be`.
+
 Depuis une machine connectée au LAN, configurer l'OS ou le navigateur pour utiliser le proxy HTTP `squid.wt6.ephec-ti.be` avec un nom d'utilisateur et un mot de passe valide.
 
 Pour interdire l'accès à certains sites web, modifier le fichier (ce sont des regex) `woodytoys/squid/configFiles/denydomain` et relancer le conteneur Squid.
